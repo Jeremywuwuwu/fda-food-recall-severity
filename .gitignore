@@ -1,0 +1,5 @@
+.DS_Store
+.ipynb_checkpoints/
+# created when you run the notebooks
+food-enforcement-0001-of-0001.json
+splits.csv
